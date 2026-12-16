@@ -23,7 +23,6 @@ Orbital Engineering Lab (OEL) is the simulation engine used in these studies. It
 | [Einstein (1915), *Explanation of the Perihelion Motion of Mercury*](reproductions/einstein-1915-mercury-perihelion/) | How much does solar relativity advance Mercury’s perihelion? | The paired trajectories give **+42.98 arcseconds per Julian century**, matching the paper’s rounded +43. |
 | [Wisdom, Peale & Mignard (1984), *The Chaotic Rotation of Hyperion*](reproductions/wisdom-peale-mignard-1984-hyperion/) | Which spin states coexist on an eccentric Saturn-centered orbit? | A broad chaotic region coexists with regular spin states. A paper-guided search recovered the 9/4 island. |
 | [Goldreich & Peale (1966), *Spin-orbit coupling in the solar system*](reproductions/goldreich-peale-1966-mercury-spin-capture/) | How often does a despinning Mercury enter 3:2 resonance in the constant-angular-lag model? | The averaged estimate was 17.83% against the quoted 16%. Two perihelion launches each captured 0/6 orientations, and an aphelion launch captured 1/6. |
-| [Rubincam (1998), *Yarkovsky thermal drag on small asteroids and Mars-Earth delivery*](reproductions/rubincam-1998-seasonal-yarkovsky/) | What size basalt sphere migrates fastest from 1.52 to 1 AU? | **Partial reproduction.** Fastest at 5.66 m radius versus about 6 m. At 6 m, OEL gives 160.91 million years, 13% shorter than the reported 185 million. |
 
 ## Replay the first reproduction
 

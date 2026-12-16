@@ -1,0 +1,34 @@
+{
+  "engine_commit": "fe52ab1cb55283b5b15b170ec62920cfd59a6ad4",
+  "best_radius_m": 5.655727202617056,
+  "minimum_Myr": 160.6566670389494,
+  "time_at_6_m_Myr": 160.9085952938514,
+  "difference_at_6_m_percent": -13.022380922242494,
+  "rounded_AU_minimum": [
+    5.66596761055661,
+    161.00319543117448
+  ],
+  "first_full_step_Myr": {
+    "native": {
+      "euler": 162.0,
+      "midpoint": 162.0,
+      "rk4": 162.0
+    },
+    "rounded_AU": {
+      "euler": 162.0,
+      "midpoint": 162.0,
+      "rk4": 162.0
+    }
+  },
+  "reference": {
+    "radius_m": 6,
+    "time_Myr": 185
+  },
+  "checks": {
+    "interior_minimum": true,
+    "radius_within_1_m": true,
+    "minimum_time_within_5_percent": false,
+    "time_at_6_m_within_5_percent": false
+  },
+  "reproduction": "partial"
+}

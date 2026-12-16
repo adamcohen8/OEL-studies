@@ -1,0 +1,21 @@
+schema_version: oel.workspace.v1
+workspace_id: rubincam_1998_seasonal_yarkovsky
+created_with: 1.6.0-dev0
+engine:
+  channel: preview
+  requirement: ==1.6.0-dev0
+  locked_version: 1.6.0-dev0
+contracts:
+  scenario: oel.scenario.v1
+  fsw: oel.fsw.boundary.v2
+  candidate: oel.fswdk.candidate.v1
+paths:
+  configs: configs
+  flight_software: fsw
+  tests: tests
+  outputs: outputs
+dependencies:
+  lock: requirements.lock
+policy:
+  network: explicit_only
+  trust_user_code: false

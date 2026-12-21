@@ -1,6 +1,6 @@
 # Reproducing the Juice one-exposure results
 
-Read the [paper](manuscript/juice-recovery.pdf) and [computation supplement](manuscript/juice-supplement.pdf). Section 4 of the supplement follows the limiting box from its six incoming coordinate ranges through the four final camera-face bounds. The recorded observations, complete partition, LPs, original trajectories, alternate trajectory and NASA inputs are included. No external service is needed during numerical replay once the environment is installed.
+Read the [paper](https://oel.space/papers/juice/) ([PDF](manuscript/juice-recovery.pdf)) and [computation supplement](manuscript/juice-supplement.pdf). Section 4 of the supplement follows the limiting box from its six incoming coordinate ranges through the four final camera-face bounds. The recorded observations, complete partition, LPs, original trajectories, alternate trajectory and NASA inputs are included. No external service is needed during numerical replay once the environment is installed.
 
 ## Offline checks without OEL
 

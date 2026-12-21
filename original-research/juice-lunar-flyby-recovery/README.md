@@ -2,7 +2,7 @@
 
 **Adam Cohen · OEL original research · November 2026**
 
-[Read the paper (PDF)](manuscript/juice-recovery.pdf) · [Computational supplement (PDF)](manuscript/juice-supplement.pdf) · [Replay instructions](REPRODUCING.md) · [LaTeX source](manuscript/)
+[Read the paper](https://oel.space/papers/juice/) · [PDF](manuscript/juice-recovery.pdf) · [Computational supplement (PDF)](manuscript/juice-supplement.pdf) · [Replay instructions](REPRODUCING.md) · [LaTeX source](manuscript/)
 
 Could a single Catalina exposure cover every direction consistent with a short optical arc after Juice passed the Moon? We fitted 25 observations from August 15–17, 2024 and evaluated an ideal, freely rotatable 4.4° square at Catalina station 703 on August 20 at 06:00 UTC.
 

@@ -2,7 +2,7 @@
 
 **Adam Cohen · Orbital Engineering Lab · November 2026**
 
-OEL Studies original research. [Read the paper](manuscript/ieee-taes/paper.pdf) · [Read the supplement](manuscript/ieee-taes/supplement.pdf)
+OEL Studies original research. [Read the paper](https://oel.space/papers/docking/) · [PDF](manuscript/ieee-taes/paper.pdf) · [Read the supplement](manuscript/ieee-taes/supplement.pdf)
 
 How can an approaching spacecraft decide whether a docking port will stay ready long enough for contact when the two vehicles have separate clocks? The receiver reports how long it spent processing a readiness request. The chaser uses that measurement, bounds on clock drift, and the remaining distance and closing speed to decide whether it can commit.
 

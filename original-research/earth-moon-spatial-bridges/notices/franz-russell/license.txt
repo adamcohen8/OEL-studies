@@ -1,0 +1,31 @@
+%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@
+%    This files contained in this distribution are part of the electronic database entitled: 
+%    “Database of Planar and Three-Dimensional Periodic Orbits and Families Near the Moon”
+%    accompanying the Journal of the Astronautical Sciences paper listed below.
+%
+%    The readers and database are free software:
+%    You can redistribute it and/or modify
+%    it under the terms of the GNU General Public License as published by
+%    the Free Software Foundation, either version 3 of the License, or
+%    (at your option) any later version.
+%
+%    The reader and database is distributed in the hope that it will be useful,
+%    but WITHOUT ANY WARRANTY; without even the implied warranty of
+%    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+%    GNU General Public License for more details.
+%
+%    You should have received a copy of the GNU General Public License
+%    along with the distribution.  If not, see <https://www.gnu.org/licenses/>.
+%
+%    Reference the papers by Franz, C. and Russell, R.P. in any
+%    published or posted or distributed derivative work.
+%    The most current uploaded version of the code and basic interfaces are available here:
+%    https://doi.org/10.5281/zenodo.6411980      
+%----------------------------------------------------------------------------------------------
+%    C. Franz and R. P. Russell, “Database of planar and three-dimensional periodic orbits and families near the Moon,” 
+%         The Journal of the Astronautical Sciences, DOI 10.1007/s40295-022-00361-9
+%    C. Franz, M.S. Thesis, The University of Texas at Austin, Aug. 2021, http://dx.doi.org/10.26153/tsw/42161
+%----------------------------------------------------------------------------------------------
+% AUTHORS:      Franz Carter and Ryan P. Russell, 
+%               send questions/comments/bugs to cfranz21@gmail.com and ryan.russell@utexas.edu
+%@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@@

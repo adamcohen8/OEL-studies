@@ -1,0 +1,97 @@
+{
+  "band": {
+    "section_x": 1.018,
+    "half_trace": 0.595786546352135,
+    "mean_rotation": 1.1484202123974798,
+    "anchor_checks": [
+      {
+        "steps": 3600,
+        "advance_turns": 1.248639248422611,
+        "max_step_turns": 0.08433725426944177,
+        "min_step_turns": 0.0002099096033185699,
+        "orbit_closure": 4.592864518559263e-10
+      },
+      {
+        "steps": 4096,
+        "advance_turns": 1.2486392484222029,
+        "max_step_turns": 0.0756742018208587,
+        "min_step_turns": 0.00018449086146243854,
+        "orbit_closure": 4.2828765768494625e-10
+      }
+    ],
+    "interior_samples": 183,
+    "first_last_sample_x": [
+      1.0043218028019927,
+      1.0294476623757134
+    ],
+    "min_sampled_half_trace_increase": 0.002652106720592462
+  },
+  "shooting": {
+    "near": {
+      "members": 399,
+      "max_arc_join": 1.4658274594125942e-12,
+      "max_terminal_boundary": 8.960435641119374e-15,
+      "seed_approach": [
+        {
+          "amplitude": 0.0004,
+          "x_gap": 1.2048206721182453e-07,
+          "vy_gap": 1.9423867181345145e-07,
+          "period_gap": 6.747595882927726e-06
+        },
+        {
+          "amplitude": 0.0008,
+          "x_gap": 4.81929741447118e-07,
+          "vy_gap": 7.76956398940154e-07,
+          "period_gap": 2.699030208930253e-05
+        },
+        {
+          "amplitude": 0.0016,
+          "x_gap": 1.9277123588512524e-06,
+          "vy_gap": 3.107818530578843e-06,
+          "period_gap": 0.00010796036084315119
+        }
+      ],
+      "nodes_sha256": "bce814729981e89f88c42b623b440bf8cd87e4c165f8b470546c5cf65d821f89"
+    },
+    "far": {
+      "members": 147,
+      "max_arc_join": 1.320665798942855e-12,
+      "max_terminal_boundary": 9.066133321817509e-15,
+      "seed_approach": [
+        {
+          "amplitude": 0.0004,
+          "x_gap": 2.661176137230825e-07,
+          "vy_gap": 3.0118179683569224e-07,
+          "period_gap": 6.775097432409893e-06
+        },
+        {
+          "amplitude": 0.0008,
+          "x_gap": 1.0643736272353266e-06,
+          "vy_gap": 1.2046382606989425e-06,
+          "period_gap": 2.710024315888404e-05
+        },
+        {
+          "amplitude": 0.0016,
+          "x_gap": 4.255994501045635e-06,
+          "vy_gap": 4.817161312953289e-06,
+          "period_gap": 0.00010839908553350597
+        }
+      ],
+      "nodes_sha256": "1bedc656d32139cb074f64c0b889b06d5ae8a022aa051d92b3440316a78e91bd"
+    }
+  },
+  "overlaps": {
+    "-0.5": {
+      "max_state_period_gap": 1.4210854715202004e-14,
+      "independent_max_arc_gap": 5.1514348342607263e-14
+    },
+    "-0.8": {
+      "max_state_period_gap": 1.4210854715202004e-14,
+      "independent_max_arc_gap": 5.595524044110789e-14
+    },
+    "-1.0": {
+      "max_state_period_gap": 8.526512829121202e-14,
+      "independent_max_arc_gap": 6.306066779870889e-14
+    }
+  }
+}

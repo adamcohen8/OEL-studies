@@ -1,0 +1,51 @@
+{
+  "complete": true,
+  "system": "local macOS arm64",
+  "checks": {
+    "perilune": "8d753a52334212085aa21304c7a136015e7122b026db489489d7ff68ec36312c",
+    "minimum": "9afe4489253b6ead58a4c907dd3aa7db9a75f455e100e8345cd7f325bbbc9fdd",
+    "chain": "1f82f692a7362eb737ac008cf5cbfd11d9597792d4aa82b127da8b18983b5cc0",
+    "regenerated": "39624d9d4bbb419e1a9b964604659b2db3f6d891ccf770b3415c041c41d70271",
+    "offaxis": "d67a0c703f8d8f788762e75258e47d673e6deee5e192e56d94acc6460039e7da",
+    "wide-predictor": "6a657f960dca5a8c3b9bc32750216684205a5ebacdf40d7ce7587d6ccfce9f27",
+    "compact/anchor": "4ab2411c54adfff3817c3c208a42e12c4ec08361ce80bc9baa086ea1109ccc40",
+    "grid-joins": "e1d05ab4c592d0c88fb68b659a971c4c66211e51c9b436a2a37d81ae5379ff80",
+    "legacy-joins": "40fa35bd36763eecaff288db9b82737488e3c7169515a9ee3528c196d9597411",
+    "cache-check": "8951482fdf87e160ffff9d706a22ce31cc110c5952141d0de4b884f48ab747ab",
+    "earlier_attachments": "e027ac532431dd80830403b6a59cc745eede364772e7e272f6aac06101adb65f",
+    "extent": "f2b2b528871200d09dc76111c3fffa75ed4b4d0d5a1ccd5add4f0e7110daad0a",
+    "route": "7181d0d3cb5750f6c7664f9d79d5a13eb9a54721a716755cb43dda91e11f0ec5"
+  },
+  "matched_grids": [
+    {
+      "arcs": 178,
+      "passed": true,
+      "upper_width": 1.1360574406887923e-08,
+      "ratio": 0.9946639984242571,
+      "comparison_sha": "136f33493cd1863657449a1231e8d6dc50c98fb7ea7d332cf85cf39b523bb514"
+    },
+    {
+      "arcs": 99,
+      "passed": true,
+      "upper_width": 1.0076340600256115e-08,
+      "ratio": 0.991785830862719,
+      "comparison_sha": "03681f64dee287746eb33f0ac5ca40cfc3de450bed3a733985431873f0612299"
+    },
+    {
+      "arcs": 128,
+      "passed": false,
+      "reason": "no enclosing complex disk for arc 22"
+    }
+  ],
+  "regional_joins": [
+    30,
+    38,
+    46,
+    54,
+    70,
+    86,
+    102,
+    110
+  ],
+  "full_blocks_in_route": 42
+}

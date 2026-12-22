@@ -1,0 +1,1 @@
+After the first five pairs and while Sun–Jupiter is running, test two additional pairs. At μ=0.005 the local cutoff is 21.83649, so test 21 planar and 22 spatial. At μ=0.025 the cutoff lies inside the interpolation warning band, 10.01542 on the direct calculation. Test 10 planar and 11 spatial. Use the same signature as in PROTOCOL.md.

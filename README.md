@@ -6,6 +6,10 @@ Orbital Engineering Lab (OEL) is the simulation engine used in these studies. It
 
 ## Original research
 
+**Spatial Bridges II** · [When Does a Spatial Bridge Meet a Shorter Spatial Orbit?](https://oel.space/papers/spatial-bridges-ii/) — Adam Cohen. Change the secondary mass fraction to estimate the transition order and explore the order-18 family. [Study files](original-research/earth-moon-spatial-bridges-ii/)
+
+**Spatial Bridges I** · [Vertical Winding and Higher-Order Spatial Bridges in the Earth–Moon Three-Body Problem](https://oel.space/papers/spatial-bridges/) — Adam Cohen. Trace the order-12 connection from the Moon’s vicinity to an orbit around both primaries. [Study files](original-research/earth-moon-spatial-bridges/) · [Downloads](https://github.com/adamcohen8/OEL-studies/releases/tag/earth-moon-spatial-bridges-v1.3.1)
+
 [Cooperative Spacecraft Docking with Time-Limited Readiness Guarantees](https://oel.space/papers/docking/) examines when receiver timing can certify a docking approach. The workspace includes the paper, supplement and offline evidence checks. [Study files](original-research/cooperative-docking/)
 
 [One-exposure recovery bounds after the 2024 Juice lunar flyby](https://oel.space/papers/juice/) — Adam Cohen. A 4.4° square centered on the least-squares prediction misses a compatible orbit. Moving the boresight by 0.20557° covers the nominal family at a 2.00″ observation-error cap. [Study files](original-research/juice-lunar-flyby-recovery/)

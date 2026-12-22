@@ -1,0 +1,5 @@
+PASS  Exact shear and geometric cancellation
+PASS  Inner impulse subtractions, finite densities and matching derivatives
+PASS  Outer equations, endpoint constants and both fixed-angle densities
+PASS  Leading integrals and all five finite integrals by moment recurrence
+K0 K1 Kc 1.549735802073101274148466 -0.2686224521389171457477797 0.5532631797132532416983018

@@ -1,0 +1,217 @@
+{
+  "twelvefold_through": 812,
+  "twofold_back_to": 0,
+  "complete": true,
+  "route": [
+    {
+      "left": 0,
+      "right": 8,
+      "method": "original 64-arc chain"
+    },
+    {
+      "left": 8,
+      "right": 9,
+      "method": "compact"
+    },
+    {
+      "left": 9,
+      "right": 10,
+      "method": "original 64-arc chain"
+    },
+    {
+      "left": 10,
+      "right": 11,
+      "method": "compact"
+    },
+    {
+      "left": 11,
+      "right": 12,
+      "method": "original 64-arc chain"
+    },
+    {
+      "left": 12,
+      "right": 13,
+      "method": "compact"
+    },
+    {
+      "left": 13,
+      "right": 14,
+      "method": "compact"
+    },
+    {
+      "left": 14,
+      "right": 15,
+      "method": "compact"
+    },
+    {
+      "left": 15,
+      "right": 16,
+      "method": "compact"
+    },
+    {
+      "left": 16,
+      "right": 17,
+      "method": "compact"
+    },
+    {
+      "left": 17,
+      "right": 18,
+      "method": "compact"
+    },
+    {
+      "left": 18,
+      "right": 19,
+      "method": "compact"
+    },
+    {
+      "left": 19,
+      "right": 20,
+      "method": "compact"
+    },
+    {
+      "left": 20,
+      "right": 21,
+      "method": "compact"
+    },
+    {
+      "left": 21,
+      "right": 22,
+      "method": "compact"
+    },
+    {
+      "left": 22,
+      "right": 25,
+      "method": "178-arc member-24 chain"
+    },
+    {
+      "left": 25,
+      "right": 26,
+      "method": "compact"
+    },
+    {
+      "left": 26,
+      "right": 27,
+      "method": "compact"
+    },
+    {
+      "left": 27,
+      "right": 28,
+      "method": "compact"
+    },
+    {
+      "left": 28,
+      "right": 29,
+      "method": "compact"
+    },
+    {
+      "left": 29,
+      "right": 30,
+      "method": "compact"
+    },
+    {
+      "left": 30,
+      "right": 34,
+      "method": "outer-34"
+    },
+    {
+      "left": 34,
+      "right": 38,
+      "method": "outer-34"
+    },
+    {
+      "left": 38,
+      "right": 42,
+      "method": "outer-42"
+    },
+    {
+      "left": 42,
+      "right": 44,
+      "method": "outer-42"
+    },
+    {
+      "left": 44,
+      "right": 46,
+      "method": "outer-42"
+    },
+    {
+      "left": 46,
+      "right": 48,
+      "method": "outer-50"
+    },
+    {
+      "left": 48,
+      "right": 50,
+      "method": "outer-50"
+    },
+    {
+      "left": 50,
+      "right": 52,
+      "method": "outer-50"
+    },
+    {
+      "left": 52,
+      "right": 54,
+      "method": "outer-50"
+    },
+    {
+      "left": 54,
+      "right": 56,
+      "method": "outer-62"
+    },
+    {
+      "left": 56,
+      "right": 58,
+      "method": "outer-62"
+    },
+    {
+      "left": 58,
+      "right": 62,
+      "method": "outer-62"
+    },
+    {
+      "left": 62,
+      "right": 70,
+      "method": "outer-62"
+    },
+    {
+      "left": 70,
+      "right": 78,
+      "method": "outer-78"
+    },
+    {
+      "left": 78,
+      "right": 82,
+      "method": "outer-78"
+    },
+    {
+      "left": 82,
+      "right": 86,
+      "method": "outer-78"
+    },
+    {
+      "left": 86,
+      "right": 90,
+      "method": "outer-94"
+    },
+    {
+      "left": 90,
+      "right": 94,
+      "method": "outer-94"
+    },
+    {
+      "left": 94,
+      "right": 102,
+      "method": "outer-94"
+    },
+    {
+      "left": 102,
+      "right": 110,
+      "method": "outer-108"
+    },
+    {
+      "left": 110,
+      "right": 812,
+      "method": "original 64-arc chain"
+    }
+  ]
+}

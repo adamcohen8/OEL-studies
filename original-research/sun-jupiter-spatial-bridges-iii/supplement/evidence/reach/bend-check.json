@@ -1,0 +1,146 @@
+{
+  "panels": 34,
+  "entry": 0.8245883967457255,
+  "factor": 0.9891185941969345,
+  "usage": 0.9764254778582286,
+  "first": {
+    "x": [
+      1.0191167192929267,
+      1.019116719292932
+    ],
+    "vz": [
+      0.1537128000799816,
+      0.1537128000903718
+    ],
+    "vy": [
+      -2.0207639489694524,
+      -2.0207639489678644
+    ],
+    "period": [
+      314.51731229586136,
+      314.5173122958792
+    ],
+    "C": [
+      -1.0147026771908032,
+      -1.0147026771811505
+    ],
+    "X": [
+      -1.7570554825853792,
+      -1.7570553317088209
+    ],
+    "Y": [
+      -0.574088396398227,
+      -0.5740882378811658
+    ],
+    "cut": [
+      -1.1829672447042132,
+      -1.1829669353105938
+    ]
+  },
+  "last": {
+    "x": [
+      1.0191167117709203,
+      1.019116711770926
+    ],
+    "vz": [
+      0.15381549105007783,
+      0.15381549106144338
+    ],
+    "vy": [
+      -2.0207482059610045,
+      -2.0207482059592663
+    ],
+    "period": [
+      314.51713664571975,
+      314.5171366457393
+    ],
+    "C": [
+      -1.0146705972803136,
+      -1.014670597269749
+    ],
+    "X": [
+      -0.5296365561757908,
+      -0.5296363910793629
+    ],
+    "Y": [
+      -1.8942882545696385,
+      -1.8942880810651037
+    ],
+    "cut": [
+      1.3646515248893132,
+      1.3646518634902753
+    ]
+  },
+  "fresh": [
+    "reach/smooth87/82-82.5.npz",
+    "reach/smooth87/82.5-83.npz",
+    "reach/smooth87/83-83.5.npz",
+    "reach/smooth87/83.5-84.npz",
+    "reach/smooth87/84-84.5.npz",
+    "reach/smooth87/84.5-85.npz",
+    "reach/smooth87/85-85.5.npz",
+    "reach/smooth87/85.5-86.npz",
+    "reach/smooth87/86-86.5.npz",
+    "reach/smooth87/86.5-87.npz",
+    "reach/smooth87/87-87.5.npz",
+    "reach/smooth87/87.5-88.npz",
+    "reach/smooth87/88-88.5.npz",
+    "reach/smooth87/88.5-89.npz",
+    "reach/smooth87/89-89.5.npz",
+    "reach/smooth87/89.5-90.npz",
+    "reach/smooth87/90-90.5.npz",
+    "reach/smooth87/90.5-91.npz",
+    "reach/smooth87/91-91.5.npz",
+    "reach/smooth87/91.5-92.npz",
+    "reach/smooth87/92-92.5.npz",
+    "reach/smooth87/92.5-93.npz",
+    "reach/smooth87/93-93.5.npz",
+    "reach/smooth87/93.5-94.npz",
+    "reach/smooth87/94-94.5.npz",
+    "reach/smooth87/94.5-94.75.npz",
+    "reach/smooth87/94.75-95.npz",
+    "reach/smooth87/95-95.25.npz",
+    "reach/smooth87/95.25-95.5.npz",
+    "reach/smooth87/95.5-95.75.npz",
+    "reach/smooth87/95.75-96.npz",
+    "reach/smooth87/96-96.25.npz",
+    "reach/smooth87/96.25-96.5.npz",
+    "reach/smooth87/96.5-96.75.npz"
+  ],
+  "paths": [
+    "reach/smooth87/82-82.5.npz",
+    "reach/smooth87/82.5-83.npz",
+    "reach/smooth87/83-83.5.npz",
+    "reach/smooth87/83.5-84.npz",
+    "reach/smooth87/84-84.5.npz",
+    "reach/smooth87/84.5-85.npz",
+    "reach/smooth87/85-85.5.npz",
+    "reach/smooth87/85.5-86.npz",
+    "reach/smooth87/86-86.5.npz",
+    "reach/smooth87/86.5-87.npz",
+    "reach/smooth87/87-87.5.npz",
+    "reach/smooth87/87.5-88.npz",
+    "reach/smooth87/88-88.5.npz",
+    "reach/smooth87/88.5-89.npz",
+    "reach/smooth87/89-89.5.npz",
+    "reach/smooth87/89.5-90.npz",
+    "reach/smooth87/90-90.5.npz",
+    "reach/smooth87/90.5-91.npz",
+    "reach/smooth87/91-91.5.npz",
+    "reach/smooth87/91.5-92.npz",
+    "reach/smooth87/92-92.5.npz",
+    "reach/smooth87/92.5-93.npz",
+    "reach/smooth87/93-93.5.npz",
+    "reach/smooth87/93.5-94.npz",
+    "reach/smooth87/94-94.5.npz",
+    "reach/smooth87/94.5-94.75.npz",
+    "reach/smooth87/94.75-95.npz",
+    "reach/smooth87/95-95.25.npz",
+    "reach/smooth87/95.25-95.5.npz",
+    "reach/smooth87/95.5-95.75.npz",
+    "reach/smooth87/95.75-96.npz",
+    "reach/smooth87/96-96.25.npz",
+    "reach/smooth87/96.25-96.5.npz",
+    "reach/smooth87/96.5-96.75.npz"
+  ]
+}

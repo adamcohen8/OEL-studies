@@ -1,0 +1,92 @@
+{
+  "count": 27,
+  "first": {
+    "C": [
+      -1.015849349708737,
+      -1.0158493497057604
+    ],
+    "period": [
+      314.52366254178884,
+      314.5236625417945
+    ],
+    "vz": [
+      0.14999400546711722,
+      0.14999400547037825
+    ]
+  },
+  "last": {
+    "C": [
+      -1.0147026771860108,
+      -1.0147026771859424
+    ],
+    "period": [
+      314.51731229587017,
+      314.5173122958704
+    ],
+    "vz": [
+      0.1537128000851401,
+      0.15371280008521285
+    ]
+  },
+  "factor": 0.9891405621494815,
+  "usage": 0.9881283579911277,
+  "join": 0.2250332688649506,
+  "paths": [
+    "span/tight_87/73.875-74.npz",
+    "span/tight_87/74-74.125.npz",
+    "span/tight_87/74.125-74.25.npz",
+    "span/tight_87/74.25-74.375.npz",
+    "span/tight_87/74.375-74.5.npz",
+    "span/tight_87/74.5-74.625.npz",
+    "span/tight_87/74.625-74.75.npz",
+    "span/tight_87/74.75-74.875.npz",
+    "span/tight_87/74.875-75.npz",
+    "span/tight_87/75-75.25.npz",
+    "span/tight_87/75.25-75.5.npz",
+    "span/tight_87/75.5-75.75.npz",
+    "span/tight_87/75.75-75.875.npz",
+    "span/tight_87/75.875-76.npz",
+    "span/tight_87/76-76.5.npz",
+    "span/tight_87/76.5-76.75.npz",
+    "span/tight_87/76.75-77.npz",
+    "span/tight_87/77-77.5.npz",
+    "span/tight_87/77.5-78.npz",
+    "span/tight_87/78-78.5.npz",
+    "span/tight_87/78.5-79.npz",
+    "span/tight_87/79-79.5.npz",
+    "span/tight_87/79.5-80.npz",
+    "span/tight_87/80-80.5.npz",
+    "span/tight_87/80.5-81.npz",
+    "span/tight_87/81-81.5.npz",
+    "span/tight_87/81.5-82.npz"
+  ],
+  "fresh": [
+    "span/tight_87/73.875-74.npz",
+    "span/tight_87/74-74.125.npz",
+    "span/tight_87/74.125-74.25.npz",
+    "span/tight_87/74.25-74.375.npz",
+    "span/tight_87/74.375-74.5.npz",
+    "span/tight_87/74.5-74.625.npz",
+    "span/tight_87/74.625-74.75.npz",
+    "span/tight_87/74.75-74.875.npz",
+    "span/tight_87/74.875-75.npz",
+    "span/tight_87/75-75.25.npz",
+    "span/tight_87/75.25-75.5.npz",
+    "span/tight_87/75.5-75.75.npz",
+    "span/tight_87/75.75-75.875.npz",
+    "span/tight_87/75.875-76.npz",
+    "span/tight_87/76-76.5.npz",
+    "span/tight_87/76.5-76.75.npz",
+    "span/tight_87/76.75-77.npz",
+    "span/tight_87/77-77.5.npz",
+    "span/tight_87/77.5-78.npz",
+    "span/tight_87/78-78.5.npz",
+    "span/tight_87/78.5-79.npz",
+    "span/tight_87/79-79.5.npz",
+    "span/tight_87/79.5-80.npz",
+    "span/tight_87/80-80.5.npz",
+    "span/tight_87/80.5-81.npz",
+    "span/tight_87/81-81.5.npz",
+    "span/tight_87/81.5-82.npz"
+  ]
+}

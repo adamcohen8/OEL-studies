@@ -2,7 +2,7 @@
 
 **Adam Cohen · Orbital Engineering Lab · December 2026**
 
-[Read Paper II online](https://oel.space/papers/spatial-bridges-ii/) · [PDF](paper.pdf) · [3D explorer](https://oel.space/papers/spatial-bridges-ii/explore/) · [Mass calculator](https://oel.space/papers/spatial-bridges-ii/#mass) · [Paper I](../earth-moon-spatial-bridges/)
+[Read Paper II online](https://oel.space/papers/spatial-bridges-ii/) · [PDF](paper.pdf) · [3D explorer](https://oel.space/papers/spatial-bridges-ii/explore/) · [Mass calculator](https://oel.space/papers/spatial-bridges-ii/#mass) · [Paper I](../earth-moon-spatial-bridges/) · [Paper III](../sun-jupiter-spatial-bridges-iii/)
 
 For Earth–Moon, the local calculation puts the change at order **14.133**. Following the selected families shows that order 14 reaches the plane and order 15 meets 16 repetitions of a shorter spatial orbit. Paper II tests how that prediction changes with mass and follows order 18 through a 19-fold junction.
 

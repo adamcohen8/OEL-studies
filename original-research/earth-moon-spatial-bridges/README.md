@@ -3,7 +3,7 @@
 **Adam Cohen · Orbital Engineering Lab · November 2026**<br>
 Edition 1.3.1 · Original research · AI-assisted · No external peer review reported
 
-[Read Paper I online](https://oel.space/papers/spatial-bridges/) · [Explore order 12 in 3D](https://oel.space/papers/spatial-bridges/explore/) · [PDF][paper] · [Paper II](../earth-moon-spatial-bridges-ii/)
+[Read Paper I online](https://oel.space/papers/spatial-bridges/) · [Explore order 12 in 3D](https://oel.space/papers/spatial-bridges/explore/) · [PDF][paper] · [Paper II](../earth-moon-spatial-bridges-ii/) · [Paper III](../sun-jupiter-spatial-bridges-iii/)
 
 [Download S1–S4](https://github.com/adamcohen8/OEL-studies/releases/tag/earth-moon-spatial-bridges-v1.3.1) · [Browse the supplements][guide] · [Catalog sources](CATALOGS.md)
 

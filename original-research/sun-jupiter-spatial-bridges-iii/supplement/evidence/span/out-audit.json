@@ -1,0 +1,94 @@
+{
+  "count": 28,
+  "first": {
+    "C": [
+      -1.0374346562615997,
+      -1.0374346562470451
+    ],
+    "period": [
+      314.34084222488326,
+      314.3408422250271
+    ],
+    "vz": [
+      0.03306119571109229,
+      0.03306119571109232
+    ]
+  },
+  "last": {
+    "C": [
+      -1.0345680074804662,
+      -1.034568007469875
+    ],
+    "period": [
+      314.51436207602234,
+      314.5143620760431
+    ],
+    "vz": [
+      0.062133913615252244,
+      0.062133913615252265
+    ]
+  },
+  "factor": 0.9893844178975574,
+  "usage": 0.9867409201288341,
+  "join": 0.7877780872493736,
+  "paths": [
+    "span/11_forward/36-36.25.npz",
+    "span/11_forward/36.25-36.5.npz",
+    "span/11_forward/36.5-36.75.npz",
+    "span/11_forward/36.75-37.npz",
+    "span/11_forward/37-37.25.npz",
+    "span/11_forward/37.25-37.5.npz",
+    "span/11_forward/37.5-37.75.npz",
+    "span/11_forward/37.75-38.npz",
+    "span/11_forward/38-38.25.npz",
+    "span/11_forward/38.25-38.5.npz",
+    "span/11_forward/38.5-38.75.npz",
+    "span/11_forward/38.75-39.npz",
+    "span/11_forward/39-39.25.npz",
+    "span/11_forward/39.25-39.5.npz",
+    "span/11_forward/39.5-39.75.npz",
+    "span/11_forward/39.75-40.npz",
+    "span/tight_forward/40-40.25.npz",
+    "span/tight_forward/40.25-40.5.npz",
+    "span/tight_forward/40.5-40.75.npz",
+    "span/tight_forward/40.75-41.npz",
+    "span/tight_forward/41-41.25.npz",
+    "span/tight_forward/41.25-41.5.npz",
+    "span/tight_forward/41.5-41.75.npz",
+    "span/tight_forward/41.75-42.npz",
+    "span/tight_forward/42-42.25.npz",
+    "span/tight_forward/42.25-42.5.npz",
+    "span/tight_forward/42.5-42.75.npz",
+    "span/tight_forward/42.75-43.npz"
+  ],
+  "fresh": [
+    "span/11_forward/36-36.25.npz",
+    "span/11_forward/36.25-36.5.npz",
+    "span/11_forward/36.5-36.75.npz",
+    "span/11_forward/36.75-37.npz",
+    "span/11_forward/37-37.25.npz",
+    "span/11_forward/37.25-37.5.npz",
+    "span/11_forward/37.5-37.75.npz",
+    "span/11_forward/37.75-38.npz",
+    "span/11_forward/38-38.25.npz",
+    "span/11_forward/38.25-38.5.npz",
+    "span/11_forward/38.5-38.75.npz",
+    "span/11_forward/38.75-39.npz",
+    "span/11_forward/39-39.25.npz",
+    "span/11_forward/39.25-39.5.npz",
+    "span/11_forward/39.5-39.75.npz",
+    "span/11_forward/39.75-40.npz",
+    "span/tight_forward/40-40.25.npz",
+    "span/tight_forward/40.25-40.5.npz",
+    "span/tight_forward/40.5-40.75.npz",
+    "span/tight_forward/40.75-41.npz",
+    "span/tight_forward/41-41.25.npz",
+    "span/tight_forward/41.25-41.5.npz",
+    "span/tight_forward/41.5-41.75.npz",
+    "span/tight_forward/41.75-42.npz",
+    "span/tight_forward/42-42.25.npz",
+    "span/tight_forward/42.25-42.5.npz",
+    "span/tight_forward/42.5-42.75.npz",
+    "span/tight_forward/42.75-43.npz"
+  ]
+}

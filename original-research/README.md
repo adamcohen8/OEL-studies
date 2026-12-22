@@ -4,6 +4,8 @@ This collection is for original orbital engineering work. Use one folder per pro
 
 ## Studies
 
+**Spatial Bridges III** · [Counting Periodic Orbits at One Jacobi Constant](https://oel.space/papers/spatial-bridges-iii/) — Adam Cohen. Follow the Sun–Jupiter order-49 family and compare the return times of three or six distinct orbits at one Jacobi constant. [Study files](sun-jupiter-spatial-bridges-iii/) · [Downloads](https://github.com/adamcohen8/OEL-studies/releases/tag/spatial-bridges-iii-v1.0.0)
+
 **Spatial Bridges II** · [When Does a Spatial Bridge Meet a Shorter Spatial Orbit?](https://oel.space/papers/spatial-bridges-ii/) — Adam Cohen. Change the secondary mass fraction to estimate the transition order and explore the order-18 family. [Study files](earth-moon-spatial-bridges-ii/)
 
 **Spatial Bridges I** · [Vertical Winding and Higher-Order Spatial Bridges in the Earth–Moon Three-Body Problem](https://oel.space/papers/spatial-bridges/) — Adam Cohen. Trace the order-12 connection from the Moon’s vicinity to an orbit around both primaries. [Study files](earth-moon-spatial-bridges/) · [Downloads](https://github.com/adamcohen8/OEL-studies/releases/tag/earth-moon-spatial-bridges-v1.3.1)
